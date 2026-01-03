@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body{
+            background: url('room.png');
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        .list ul li a{
+         
+         text-decoration: none;
+         margin-top: 2px;
+         color:#fff;
+         margin-bottom: 30px;
+       
+        }
+        .list ul{
+            list-style: none;
+            text-decoration: none;
+            display: inline-flex;
+            padding: 0;
+            margin:0;
+            width: 100%;
+            gap:10px;
+            margin-left: 20px;
+            margin-top: 10x;
+            position: relative;
+        
+            
+            
+        }
+        .list ul li{
+    
+            width:130px;
+            margin:4px;
+            padding:15px;
+        
+
+        }
+        .list{
+          background: rgb(0, 100, 0);
+            height: 55px;
+
+        }
+        .list ul li:hover{
+background: #2bab0d;
+border-radius: 3px;
+height: 15px;
+        }
+.list ul li i{
+    color:#fff;
+    display: flex;
+}
+.sub_list{
+    display: none;
+}
+.list ul li:hover .sub_list{
+    display:block;
+    position: absolute;
+    background: rgb(0, 100, 0);
+    margin-top: -15px;
+    margin-left: -15px;
+}
+.list ul li:hover .sub_list ul{
+    display: block;
+    margin:-2px;
+}
+.list ul li:hover .sub_list ul li{
+    width:150px;
+    padding: 10px;
+    border-bottom: 1px dotted #fff;
+    background: transparent;
+    border-radius: 0;
+    text-align: left;
+}
+.list ul li:hover .sub_list ul li:last-child{
+border-bottom: none;
+}
+.list ul li:hover .sub_list ul li a:hover{
+color:#b2ff00;
+}
+.fa-angle-right{
+     float: right;
+     color: #fff;
+     
+}
+.sub_list2{
+    display: none;
+}
+.hover_me:hover .sub_list2{
+    position: absolute;
+    display: block;
+    margin-top: -40px;
+    margin-left: 150px;
+    background: rgba(0,100,0);
+
+}
+.menu{
+    display: flex;
+    gap: 2px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="list">
+        <ul>
+            <li><a href="#" class="menu"><i class="fa-solid fa-house-chimney"></i>Home</a></li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-user"></i>About Us</a>
+                                <div class="sub_list">
+                    <ul>
+                        <li><a href="#">Mission</a></li>
+                        <li><a href="#">Vision</a></li>
+                        <li><a href="#">Team</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="#"class="menu"><i class="fa-solid fa-clone"></i>Services</a>
+             <div class="sub_list">
+                    <ul>
+                        <li><a href="#" class="menu">Web Designing</a></li>
+                        <li class="hover_me"><a href="#">Marketing</a><i class="fa-solid fa-angle-right"></i>
+                        <div class="sub_list2">
+                            <ul>
+                            <li><a href="#">SEO</a></li>
+                        <li><a href="#">Social Media</a></li>
+                        <li><a href="#">Emial Marketing</a></li>
+                            </ul>
+                        </div>
+                        </li>
+                        <li class="hover_me"><a href="#">Mobile App</a><i class="fa-solid fa-angle-right"></i>
+                        <div class="sub_list2">
+                            <ul>
+                            <li><a href="#">Android App</a></li>
+                        <li><a href="#">iOS App</a></li>
+                        <li><a href="#">Ionic App</a></li>
+                        <li><a href="#">Flutter App</a></li>
+                        <li><a href="#">Unity App</a></li>
+                            </ul>
+                        </div>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-users"></i>Clients</a>
+             <div class="sub_list">
+                    
+                </div>
+            </li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-angellist"></i>Investers</a></li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-inr"></i>Pricing</a></li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-edit"></i>Training</a></li>
+            <li><a href="#" class="menu"><i class="fa-solid fa-phone"></i>Contact</a></li>
+            <p></p>
+        </ul>
+    </div>
+</body>
+</html>
